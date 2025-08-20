@@ -1,8 +1,8 @@
 import chalk from "chalk";
 import detect from "detect-port";
 
-export const frontendPort = process.env.PORT;
-export const backendPort = process.env.VITE_BACKEND_PORT;
+export const frontendPort = process.env.PORT || 3000;
+export const backendPort = process.env.VITE_BACKEND_PORT || 3001;
 
 export const getBackendPort = async () => {
   return detect(Number(backendPort))
